@@ -6,7 +6,7 @@
 ## 📅 오늘 환율 (2026-12-24)
 > 미국 달러(USD): 1,338.2 원
 > 일본 엔(JPY(100)): 826.79 원
-> 유로(EUR): 요청 실패 (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+> 유로(EUR): 1,428.39 원
 
 ## 📅 어제 환율 (2026-12-23)
 > 미국 달러(USD): 1,337.6 원

@@ -11,7 +11,7 @@
 ## 📅 어제 환율 (2026-12-24)
 > 미국 달러(USD): 1,338.2 원
 > 일본 엔(JPY(100)): 826.79 원
-> 유로(EUR): 요청 실패 (HTTPSConnectionPool(host='oapi.koreaexim.go.kr', port=443): Max retries exceeded with url: /site/program/financial/exchangeJSON?authkey=TMpgcNWjN7IP4vyNpyTPi4pLfoMbWzpV&searchdate=20261224&data=AP01 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1148)'))))
+> 유로(EUR): 1,428.39 원
 
 ---
 자동 업데이트 봇에 의해 관리됩니다.
